@@ -17,16 +17,24 @@ jobs:
           path: origen
       - name: Generar M3U
         run: |
-          BASE="origen/catalog/tv/all"
           echo "#EXTM3U" > lista.m3u
 
           for CAT in Documentaries Entertainment Kids Lifestyle Premium Sports; do
-            jq -r '.metas[] | .name as $n | .logo as $l | .streams[]?.url | select(test("^http://(181|186|190|168|45\\.70)\\.") or contains("Historia%20y%20vida")) | "#EXTINF:-1 tvg-logo=\"\($l)\",\($n) (Latam)\n\(.)"' "${BASE}/genre=${CAT}.json" >> lista.m3u
+            FILE=$(find origen -name "genre=${CAT}.json" | head -n 1)
+            if [ -n "$FILE" ]; then
+              jq -r '.metas[] | .name as $n | .logo as $l | .streams[]?.url | select(test("^http://(181|186|190|168|45\\.70)\\.") or contains("Historia%20y%20vida")) | "#EXTINF:-1 tvg-logo=\"\($l)\",\($n) (Latam)\n\(.)"' "$FILE" >> lista.m3u
+            fi
           done
 
-          jq -r '.metas[] | select(.name | test("Fox Deportes"; "i") | not) | .name as $n | .logo as $l | .streams[]?.url | select(startswith("http") and (contains(".mpd") | not) and (test("noticias|news"; "i") | not)) | "#EXTINF:-1 tvg-logo=\"\($l)\",\($n) (ES)\n\(.)"' "${BASE}/genre=Latino.json" >> lista.m3u
+          FILE_LAT=$(find origen -name "genre=Latino.json" | head -n 1)
+          if [ -n "$FILE_LAT" ]; then
+            jq -r '.metas[] | select(.name | test("Fox Deportes"; "i") | not) | .name as $n | .logo as $l | .streams[]?.url | select(startswith("http") and (contains(".mpd") | not) and (test("noticias|news"; "i") | not)) | "#EXTINF:-1 tvg-logo=\"\($l)\",\($n) (ES)\n\(.)"' "$FILE_LAT" >> lista.m3u
+          fi
 
-          jq -r '.metas[] | .name as $n | .logo as $l | .streams[]?.url | select(startswith("http") and (contains(".mpd") | not)) | "#EXTINF:-1 tvg-logo=\"\($l)\",\($n)\n\(.)"' "${BASE}/genre=Music.json" >> lista.m3u
+          FILE_MUS=$(find origen -name "genre=Music.json" | head -n 1)
+          if [ -n "$FILE_MUS" ]; then
+            jq -r '.metas[] | .name as $n | .logo as $l | .streams[]?.url | select(startswith("http") and (contains(".mpd") | not)) | "#EXTINF:-1 tvg-logo=\"\($l)\",\($n)\n\(.)"' "$FILE_MUS" >> lista.m3u
+          fi
 
           rm -rf origen
       - name: Guardar cambios
