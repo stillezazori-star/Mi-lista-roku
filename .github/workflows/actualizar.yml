@@ -10,50 +10,65 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Descargar repositorio
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
           repository: yowmamasita/usa-tv-next
           path: origen
-      - name: Generar M3U
-        run: |
-          echo "#EXTM3U" > lista.m3u
+      - run: |
+          node -e '
+          const fs = require("fs");
+          const cats = ["Documentaries", "Entertainment", "Kids", "Lifestyle", "Premium", "Sports"];
+          const ips = ["http://181.", "http://186.", "http://190.", "http://168.", "http://45.70."];
+          const out = ["#EXTM3U"];
+          const seen = new Set();
 
-          for M in origen/meta/tv/*.json; do
-            ID=$(basename "$M")
-            S="origen/stream/tv/${ID}"
-            [ -f "$S" ] || continue
+          function add(logo, name, url) {
+            if (!url  !url.startsWith("http")  url.includes(".mpd") || seen.has(url)) return;
+            seen.add(url);
+            out.push("#EXTINF:-1 tvg-logo=\"" + logo + "\"," + name);
+            out.push(url);
+          }
 
-            jq -s -r '
-              (.[0].meta // .[0]) as $m |
-              (.[1].streams // []) as $st |
-              ($m.genre // ($m.genres[0]? // "")) as $g |
-              $m.name as $n |
-              $m.logo as $l |
-              if $g == "Latino" then
-                select($n | test("Fox Deportes"; "i") | not) |
-                $st[]?.url |
-                select(startswith("http") and (contains(".mpd") | not) and (test("noticias|news"; "i") | not)) |
-                "#EXTINF:-1 tvg-logo=\"\($l)\",\($n) (ES)\n\(.)"
-              elif $g == "Music" then
-                $st[]?.url |
-                select(startswith("http") and (contains(".mpd") | not)) |
-                "#EXTINF:-1 tvg-logo=\"\($l)\",\($n)\n\(.)"
-              elif ($g | IN("Documentaries", "Entertainment", "Kids", "Lifestyle", "Premium", "Sports")) then
-                $st[]?.url |
-                select(test("^http://(181|186|190|168|45\\.70)\\.") or contains("Historia%20y%20vida")) |
-                "#EXTINF:-1 tvg-logo=\"\($l)\",\($n) (Latam)\n\(.)"
-              else
-                empty
-              end
-            ' "$M" "$S" >> lista.m3u
-          done
+          for (const file of fs.readdirSync("origen/meta/tv")) {
+            const mPath = "origen/meta/tv/" + file;
+            const sPath = "origen/stream/tv/" + file;
+            if (!fs.existsSync(sPath)) continue;
+            const rawM = JSON.parse(fs.readFileSync(mPath, "utf8"));
+            const meta = rawM.meta || rawM;
+            const streams = JSON.parse(fs.readFileSync(sPath, "utf8")).streams || [];
+            const genre = meta.genre  (meta.genres && meta.genres[0])  "";
+            const name = meta.name || "";
+            const logo = meta.logo || "";
 
+            if (genre === "Latino") {
+              if (name.toLowerCase().includes("fox deportes")) continue;
+              let i = 1;
+              for (const s of streams) {
+                const u = s.url || "";
+                if (!u.toLowerCase().includes("noticias") && !u.toLowerCase().includes("news")) {
+                  add(logo, name + " (ES " + i++ + ")", u);
+                }
+              }
+            } else if (genre === "Music") {
+              let i = 1;
+              for (const s of streams) {
+                add(logo, name + " (Opción " + i++ + ")", s.url || "");
+              }
+            } else if (cats.includes(genre)) {
+              let i = 1;
+              for (const s of streams) {
+                const u = s.url || "";
+                if (ips.some(p => u.startsWith(p)) || u.includes("Historia%20y%20vida")) {
+                  add(logo, name + " (Latam " + i++ + ")", u);
+                }
+              }
+            }
+          }
+          fs.writeFileSync("lista.m3u", out.join("\n"));
+          '
           rm -rf origen
-      - name: Guardar cambios
-        run: |
-          git config user.name "github-actions"
-          git config user.email "actions@github.com"
+          git config user.name "bot"
+          git config user.email "bot@github.com"
           git add lista.m3u
-          git commit -m "Actualizar lista M3U" || exit 0
+          git commit -m "update" || exit 0
           git push
