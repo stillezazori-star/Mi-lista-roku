@@ -1,0 +1,80 @@
+name: Actualizar Lista M3U Roku
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generar M3U
+        run: |
+          python3 -c '
+          import urllib.request, json
+
+          base = "https://githubusercontent.com"
+          cats_latam = ["Documentaries", "Entertainment", "Kids", "Lifestyle", "Premium", "Sports"]
+          latam_ips = ("http://181.", "http://186.", "http://190.", "http://168.", "http://45.70.")
+
+          lines = ["#EXTM3U"]
+          seen = set()
+
+          def add_stream(logo, name, url):
+              if url and url.startswith("http") and ".mpd" not in url and url not in seen:
+                  seen.add(url)
+                  lines.append(f"#EXTINF:-1 tvg-logo=\"{logo}\",{name}")
+                  lines.append(url)
+
+          for cat in cats_latam:
+              try:
+                  data = json.loads(urllib.request.urlopen(f"{base}genre={cat}.json").read().decode())
+                  for m in data.get("metas", []):
+                      name, logo = m.get("name", ""), m.get("logo", "")
+                      idx = 1
+                      for s in m.get("streams", []):
+                          u = s.get("url", "")
+                          if u.startswith(latam_ips) or "Historia%20y%20vida" in u:
+                              add_stream(logo, f"{name} (Latam {idx})", u)
+                              idx += 1
+              except Exception:
+                  pass
+
+          try:
+              data = json.loads(urllib.request.urlopen(f"{base}genre=Latino.json").read().decode())
+              for m in data.get("metas", []):
+                  name, logo = m.get("name", ""), m.get("logo", "")
+                  if "fox deportes" in name.lower():
+                      continue
+                  idx = 1
+                  for s in m.get("streams", []):
+                      u = s.get("url", "")
+                      if "noticias" not in u.lower() and "news" not in u.lower():
+                          add_stream(logo, f"{name} (ES {idx})", u)
+                          idx += 1
+          except Exception:
+              pass
+
+          try:
+              data = json.loads(urllib.request.urlopen(f"{base}genre=Music.json").read().decode())
+              for m in data.get("metas", []):
+                  name, logo = m.get("name", ""), m.get("logo", "")
+                  idx = 1
+                  for s in m.get("streams", []):
+                      add_stream(logo, f"{name} (Opción {idx})", s.get("url", ""))
+                      idx += 1
+          except Exception:
+              pass
+
+          with open("lista.m3u", "w", encoding="utf-8") as f:
+              f.write("\n".join(lines))
+          '
+      - name: Guardar cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@https://github.com"
+          git add lista.m3u
+          git commit -m "Actualizar lista M3U" || exit 0
+          git push
