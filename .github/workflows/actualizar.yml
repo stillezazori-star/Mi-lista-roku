@@ -17,25 +17,64 @@ jobs:
           path: origen
       - name: Generar M3U
         run: |
-          echo "#EXTM3U" > lista.m3u
+          python3 - << 'EOF'
+          import json, os
 
-          for CAT in Documentaries Entertainment Kids Lifestyle Premium Sports; do
-            FILE=$(find origen -name "genre=${CAT}.json" | head -n 1)
-            if [ -n "$FILE" ]; then
-              jq -r '.metas[] | .name as $n | .logo as $l | .streams[]?.url | select(test("^http://(181|186|190|168|45\\.70)\\.") or contains("Historia%20y%20vida")) | "#EXTINF:-1 tvg-logo=\"\($l)\",\($n) (Latam)\n\(.)"' "$FILE" >> lista.m3u
-            fi
-          done
+          with open("origen/catalog/tv/all.json", encoding="utf-8") as f:
+              metas = json.load(f).get("metas", [])
 
-          FILE_LAT=$(find origen -name "genre=Latino.json" | head -n 1)
-          if [ -n "$FILE_LAT" ]; then
-            jq -r '.metas[] | select(.name | test("Fox Deportes"; "i") | not) | .name as $n | .logo as $l | .streams[]?.url | select(startswith("http") and (contains(".mpd") | not) and (test("noticias|news"; "i") | not)) | "#EXTINF:-1 tvg-logo=\"\($l)\",\($n) (ES)\n\(.)"' "$FILE_LAT" >> lista.m3u
-          fi
+          cats_latam = {"Documentaries", "Entertainment", "Kids", "Lifestyle", "Premium", "Sports"}
+          latam_ips = ("http://181.", "http://186.", "http://190.", "http://168.", "http://45.70.")
 
-          FILE_MUS=$(find origen -name "genre=Music.json" | head -n 1)
-          if [ -n "$FILE_MUS" ]; then
-            jq -r '.metas[] | .name as $n | .logo as $l | .streams[]?.url | select(startswith("http") and (contains(".mpd") | not)) | "#EXTINF:-1 tvg-logo=\"\($l)\",\($n)\n\(.)"' "$FILE_MUS" >> lista.m3u
-          fi
+          lines = ["#EXTM3U"]
+          seen = set()
 
+          def add_stream(logo, name, url):
+              if url and url.startswith("http") and ".mpd" not in url and url not in seen:
+                  seen.add(url)
+                  lines.append(f'#EXTINF:-1 tvg-logo="{logo}",{name}')
+                  lines.append(url)
+
+          for m in metas:
+              cid = m.get("id", "")
+              name = m.get("name", "")
+              logo = m.get("logo", "")
+              genres = set(m.get("genres", []))
+              if m.get("genre"):
+                  genres.add(m.get("genre"))
+
+              spath = f"origen/stream/tv/{cid}.json"
+              if not os.path.exists(spath):
+                  continue
+
+              with open(spath, encoding="utf-8") as sf:
+                  streams = json.load(sf).get("streams", [])
+
+              if "Latino" in genres:
+                  if "fox deportes" in name.lower():
+                      continue
+                  idx = 1
+                  for s in streams:
+                      u = s.get("url", "")
+                      if "noticias" not in u.lower() and "news" not in u.lower():
+                          add_stream(logo, f"{name} (ES {idx})", u)
+                          idx += 1
+              elif "Music" in genres:
+                  idx = 1
+                  for s in streams:
+                      add_stream(logo, f"{name} (Opción {idx})", s.get("url", ""))
+                      idx += 1
+              elif genres & cats_latam:
+                  idx = 1
+                  for s in streams:
+                      u = s.get("url", "")
+                      if u.startswith(latam_ips) or "Historia%20y%20vida" in u:
+                          add_stream(logo, f"{name} (Latam {idx})", u)
+                          idx += 1
+
+          with open("lista.m3u", "w", encoding="utf-8") as out:
+              out.write("\n".join(lines))
+          EOF
           rm -rf origen
       - name: Guardar cambios
         run: |
