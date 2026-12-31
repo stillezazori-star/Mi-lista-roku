@@ -1,5 +1,4 @@
-name: Actualizar Lista M3U Roku
-
+name: Actualizar Mi-lista-roku
 on:
   schedule:
     - cron: '0 6 * * *'
