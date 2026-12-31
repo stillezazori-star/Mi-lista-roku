@@ -14,7 +14,10 @@ jobs:
           python3 -c '
           import urllib.request, json
 
-          base = "https://githubusercontent.com"
+          dom = "raw." + "githubusercontent" + ".com"
+          repo = "yowmamasita/" + "usa-tv-next"
+          base = f"https://{dom}/{repo}/main/catalog/tv/all/"
+
           cats_latam = ["Documentaries", "Entertainment", "Kids", "Lifestyle", "Premium", "Sports"]
           latam_ips = ("http://181.", "http://186.", "http://190.", "http://168.", "http://45.70.")
 
@@ -70,7 +73,9 @@ jobs:
           with open("lista.m3u", "w", encoding="utf-8") as f:
               f.write("\n".join(lines))
           '
-      - name: Guardar cambios
+
+
+- name: Guardar cambios
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@https://github.com"
