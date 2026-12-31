@@ -1,4 +1,3 @@
-yaml
 name: Actualizar Lista M3U Roku
 
 on:
@@ -13,68 +12,18 @@ jobs:
       - uses: actions/checkout@v4
       - name: Generar M3U
         run: |
-          python3 -c '
-          import urllib.request, json
+          DOM="https://githubusercontent.com"
+          BASE="https://${DOM}/yowmamasita/usa-tv-next/main/catalog/tv/all"
+          echo "#EXTM3U" > lista.m3u
 
-          dom = "raw." + "githubusercontent" + ".com"
-          repo = "yowmamasita/" + "usa-tv-next"
-          base = f"https://{dom}/{repo}/main/catalog/tv/all/"
+          for CAT in Documentaries Entertainment Kids Lifestyle Premium Sports; do
+            curl -s -A "Mozilla/5.0" "${BASE}/genre=${CAT}.json" | jq -r '.metas[] | .name as $n | .logo as $l | .streams[]?.url | select(test("^http://(181|186|190|168|45\\.70)\\.") or contains("Historia%20y%20vida")) | "#EXTINF:-1 tvg-logo=\"\($l)\",\($n) (Latam)\n\(.)"' >> lista.m3u
+          done
 
-          cats_latam = ["Documentaries", "Entertainment", "Kids", "Lifestyle", "Premium", "Sports"]
-          latam_ips = ("http://181.", "http://186.", "http://190.", "http://168.", "http://45.70.")
+          curl -s -A "Mozilla/5.0" "${BASE}/genre=Latino.json" | jq -r '.metas[] | select(.name | test("Fox Deportes"; "i") | not) | .name as $n | .logo as $l | .streams[]?.url | select(startswith("http") and (contains(".mpd") | not) and (test("noticias|news"; "i") | not)) | "#EXTINF:-1 tvg-logo=\"\($l)\",\($n) (ES)\n\(.)"' >> lista.m3u
 
-          lines = ["#EXTM3U"]
-          seen = set()
+          curl -s -A "Mozilla/5.0" "${BASE}/genre=Music.json" | jq -r '.metas[] | .name as $n | .logo as $l | .streams[]?.url | select(startswith("http") and (contains(".mpd") | not)) | "#EXTINF:-1 tvg-logo=\"\($l)\",\($n)\n\(.)"' >> lista.m3u
 
-          def add_stream(logo, name, url):
-              if url and url.startswith("http") and ".mpd" not in url and url not in seen:
-                  seen.add(url)
-                  lines.append(f"#EXTINF:-1 tvg-logo=\"{logo}\",{name}")
-                  lines.append(url)
-
-          for cat in cats_latam:
-              try:
-                  data = json.loads(urllib.request.urlopen(f"{base}genre={cat}.json").read().decode())
-                  for m in data.get("metas", []):
-                      name, logo = m.get("name", ""), m.get("logo", "")
-                      idx = 1
-                      for s in m.get("streams", []):
-                          u = s.get("url", "")
-                          if u.startswith(latam_ips) or "Historia%20y%20vida" in u:
-                              add_stream(logo, f"{name} (Latam {idx})", u)
-                              idx += 1
-              except Exception:
-                  pass
-
-          try:
-              data = json.loads(urllib.request.urlopen(f"{base}genre=Latino.json").read().decode())
-              for m in data.get("metas", []):
-                  name, logo = m.get("name", ""), m.get("logo", "")
-                  if "fox deportes" in name.lower():
-                      continue
-                  idx = 1
-                  for s in m.get("streams", []):
-                      u = s.get("url", "")
-                      if "noticias" not in u.lower() and "news" not in u.lower():
-                          add_stream(logo, f"{name} (ES {idx})", u)
-                          idx += 1
-          except Exception:
-              pass
-
-          try:
-              data = json.loads(urllib.request.urlopen(f"{base}genre=Music.json").read().decode())
-              for m in data.get("metas", []):
-                  name, logo = m.get("name", ""), m.get("logo", "")
-                  idx = 1
-                  for s in m.get("streams", []):
-                      add_stream(logo, f"{name} (Opción {idx})", s.get("url", ""))
-                      idx += 1
-          except Exception:
-              pass
-
-          with open("lista.m3u", "w", encoding="utf-8") as f:
-              f.write("\n".join(lines))
-          '
       - name: Guardar cambios
         run: |
           git config user.name "github-actions[bot]"
