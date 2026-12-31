@@ -10,24 +10,29 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+        with:
+          repository: yowmamasita/usa-tv-next
+          path: origen
       - name: Generar M3U
         run: |
-          DOM="https://githubusercontent.com"
-          BASE="https://${DOM}/yowmamasita/usa-tv-next/main/catalog/tv/all"
+          BASE="origen/catalog/tv/all"
           echo "#EXTM3U" > lista.m3u
 
           for CAT in Documentaries Entertainment Kids Lifestyle Premium Sports; do
-            curl -s -A "Mozilla/5.0" "${BASE}/genre=${CAT}.json" | jq -r '.metas[] | .name as $n | .logo as $l | .streams[]?.url | select(test("^http://(181|186|190|168|45\\.70)\\.") or contains("Historia%20y%20vida")) | "#EXTINF:-1 tvg-logo=\"\($l)\",\($n) (Latam)\n\(.)"' >> lista.m3u
+            jq -r '.metas[] | .name as $n | .logo as $l | .streams[]?.url | select(test("^http://(181|186|190|168|45\\.70)\\.") or contains("Historia%20y%20vida")) | "#EXTINF:-1 tvg-logo=\"\($l)\",\($n) (Latam)\n\(.)"' "${BASE}/genre=${CAT}.json" >> lista.m3u
           done
 
-          curl -s -A "Mozilla/5.0" "${BASE}/genre=Latino.json" | jq -r '.metas[] | select(.name | test("Fox Deportes"; "i") | not) | .name as $n | .logo as $l | .streams[]?.url | select(startswith("http") and (contains(".mpd") | not) and (test("noticias|news"; "i") | not)) | "#EXTINF:-1 tvg-logo=\"\($l)\",\($n) (ES)\n\(.)"' >> lista.m3u
+          jq -r '.metas[] | select(.name | test("Fox Deportes"; "i") | not) | .name as $n | .logo as $l | .streams[]?.url | select(startswith("http") and (contains(".mpd") | not) and (test("noticias|news"; "i") | not)) | "#EXTINF:-1 tvg-logo=\"\($l)\",\($n) (ES)\n\(.)"' "${BASE}/genre=Latino.json" >> lista.m3u
 
-          curl -s -A "Mozilla/5.0" "${BASE}/genre=Music.json" | jq -r '.metas[] | .name as $n | .logo as $l | .streams[]?.url | select(startswith("http") and (contains(".mpd") | not)) | "#EXTINF:-1 tvg-logo=\"\($l)\",\($n)\n\(.)"' >> lista.m3u
+          jq -r '.metas[] | .name as $n | .logo as $l | .streams[]?.url | select(startswith("http") and (contains(".mpd") | not)) | "#EXTINF:-1 tvg-logo=\"\($l)\",\($n)\n\(.)"' "${BASE}/genre=Music.json" >> lista.m3u
 
+          rm -rf origen
       - name: Guardar cambios
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@https://github.com"
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
           git add lista.m3u
           git commit -m "Actualizar lista M3U" || exit 0
           git push
