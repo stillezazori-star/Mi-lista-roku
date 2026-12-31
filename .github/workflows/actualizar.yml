@@ -1,4 +1,6 @@
-name: Actualizar Mi-lista-roku
+yaml
+name: Actualizar Lista M3U Roku
+
 on:
   schedule:
     - cron: '0 6 * * *'
@@ -73,9 +75,7 @@ jobs:
           with open("lista.m3u", "w", encoding="utf-8") as f:
               f.write("\n".join(lines))
           '
-
-
-- name: Guardar cambios
+      - name: Guardar cambios
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@https://github.com"
