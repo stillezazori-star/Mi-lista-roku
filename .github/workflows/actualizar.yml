@@ -19,29 +19,35 @@ jobs:
         run: |
           echo "#EXTM3U" > lista.m3u
 
-          jq -s -r '
-            map(.meta // .) |
-            .[] |
-            (.genre // (.genres[0]? // "")) as $g |
-            .name as $n |
-            .logo as $l |
-            if $g == "Latino" then
-              select($n | test("Fox Deportes"; "i") | not) |
-              .streams[]?.url |
-              select(startswith("http") and (contains(".mpd") | not) and (test("noticias|news"; "i") | not)) |
-              "#EXTINF:-1 tvg-logo=\"\($l)\",\($n) (ES)\n\(.)"
-            elif $g == "Music" then
-              .streams[]?.url |
-              select(startswith("http") and (contains(".mpd") | not)) |
-              "#EXTINF:-1 tvg-logo=\"\($l)\",\($n)\n\(.)"
-            elif ($g | IN("Documentaries", "Entertainment", "Kids", "Lifestyle", "Premium", "Sports")) then
-              .streams[]?.url |
-              select(test("^http://(181|186|190|168|45\\.70)\\.") or contains("Historia%20y%20vida")) |
-              "#EXTINF:-1 tvg-logo=\"\($l)\",\($n) (Latam)\n\(.)"
-            else
-              empty
-            end
-          ' origen/meta/tv/*.json >> lista.m3u
+          for M in origen/meta/tv/*.json; do
+            ID=$(basename "$M")
+            S="origen/stream/tv/${ID}"
+            [ -f "$S" ] || continue
+
+            jq -s -r '
+              (.[0].meta // .[0]) as $m |
+              (.[1].streams // []) as $st |
+              ($m.genre // ($m.genres[0]? // "")) as $g |
+              $m.name as $n |
+              $m.logo as $l |
+              if $g == "Latino" then
+                select($n | test("Fox Deportes"; "i") | not) |
+                $st[]?.url |
+                select(startswith("http") and (contains(".mpd") | not) and (test("noticias|news"; "i") | not)) |
+                "#EXTINF:-1 tvg-logo=\"\($l)\",\($n) (ES)\n\(.)"
+              elif $g == "Music" then
+                $st[]?.url |
+                select(startswith("http") and (contains(".mpd") | not)) |
+                "#EXTINF:-1 tvg-logo=\"\($l)\",\($n)\n\(.)"
+              elif ($g | IN("Documentaries", "Entertainment", "Kids", "Lifestyle", "Premium", "Sports")) then
+                $st[]?.url |
+                select(test("^http://(181|186|190|168|45\\.70)\\.") or contains("Historia%20y%20vida")) |
+                "#EXTINF:-1 tvg-logo=\"\($l)\",\($n) (Latam)\n\(.)"
+              else
+                empty
+              end
+            ' "$M" "$S" >> lista.m3u
+          done
 
           rm -rf origen
       - name: Guardar cambios
