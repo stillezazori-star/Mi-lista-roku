@@ -10,65 +10,24 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/checkout@v4
-        with:
-          repository: yowmamasita/usa-tv-next
-          path: origen
-      - run: |
-          node -e '
-          const fs = require("fs");
-          const cats = ["Documentaries", "Entertainment", "Kids", "Lifestyle", "Premium", "Sports"];
-          const ips = ["http://181.", "http://186.", "http://190.", "http://168.", "http://45.70."];
-          const out = ["#EXTM3U"];
-          const seen = new Set();
+      - name: Generar M3U
+        run: |
+          DOM="https://githubusercontent.com"
+          BASE="https://${DOM}/yowmamasita/usa-tv-next/main/catalog/tv/all"
+          echo "#EXTM3U" > lista.m3u
 
-          function add(logo, name, url) {
-            if (!url  !url.startsWith("http")  url.includes(".mpd") || seen.has(url)) return;
-            seen.add(url);
-            out.push("#EXTINF:-1 tvg-logo=\"" + logo + "\"," + name);
-            out.push(url);
-          }
+          for CAT in Documentaries Entertainment Kids Lifestyle Premium Sports; do
+            curl -s -A "Mozilla/5.0" "${BASE}/genre=${CAT}.json" | jq -r '.metas[] | .name as $n | .logo as $l | .streams[]?.url | select(test("^http://(181|186|190|168|45\\.70)\\.") or contains("Historia%20y%20vida")) | "#EXTINF:-1 tvg-logo=\"\($l)\",\($n) (Latam)\n\(.)"' >> lista.m3u
+          done
 
-          for (const file of fs.readdirSync("origen/meta/tv")) {
-            const mPath = "origen/meta/tv/" + file;
-            const sPath = "origen/stream/tv/" + file;
-            if (!fs.existsSync(sPath)) continue;
-            const rawM = JSON.parse(fs.readFileSync(mPath, "utf8"));
-            const meta = rawM.meta || rawM;
-            const streams = JSON.parse(fs.readFileSync(sPath, "utf8")).streams || [];
-            const genre = meta.genre  (meta.genres && meta.genres[0])  "";
-            const name = meta.name || "";
-            const logo = meta.logo || "";
+          curl -s -A "Mozilla/5.0" "${BASE}/genre=Latino.json" | jq -r '.metas[] | select(.name | test("Fox Deportes"; "i") | not) | .name as $n | .logo as $l | .streams[]?.url | select(startswith("http") and (contains(".mpd") | not) and (test("noticias|news"; "i") | not)) | "#EXTINF:-1 tvg-logo=\"\($l)\",\($n) (ES)\n\(.)"' >> lista.m3u
 
-            if (genre === "Latino") {
-              if (name.toLowerCase().includes("fox deportes")) continue;
-              let i = 1;
-              for (const s of streams) {
-                const u = s.url || "";
-                if (!u.toLowerCase().includes("noticias") && !u.toLowerCase().includes("news")) {
-                  add(logo, name + " (ES " + i++ + ")", u);
-                }
-              }
-            } else if (genre === "Music") {
-              let i = 1;
-              for (const s of streams) {
-                add(logo, name + " (Opción " + i++ + ")", s.url || "");
-              }
-            } else if (cats.includes(genre)) {
-              let i = 1;
-              for (const s of streams) {
-                const u = s.url || "";
-                if (ips.some(p => u.startsWith(p)) || u.includes("Historia%20y%20vida")) {
-                  add(logo, name + " (Latam " + i++ + ")", u);
-                }
-              }
-            }
-          }
-          fs.writeFileSync("lista.m3u", out.join("\n"));
-          '
-          rm -rf origen
-          git config user.name "bot"
-          git config user.email "bot@github.com"
+          curl -s -A "Mozilla/5.0" "${BASE}/genre=Music.json" | jq -r '.metas[] | .name as $n | .logo as $l | .streams[]?.url | select(startswith("http") and (contains(".mpd") | not)) | "#EXTINF:-1 tvg-logo=\"\($l)\",\($n)\n\(.)"' >> lista.m3u
+
+      - name: Guardar cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@https://github.com"
           git add lista.m3u
-          git commit -m "update" || exit 0
+          git commit -m "Actualizar lista M3U" || exit 0
           git push
