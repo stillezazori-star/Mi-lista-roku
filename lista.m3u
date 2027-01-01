@@ -1,1 +1,743 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/espn-us.png",ESPN (Latam 1)
+http://181.119.215.61:8000/play/a05r/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/espn-us.png",ESPN (Latam 2)
+http://186.33.57.100:8000/play/a1kq/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/espn-us.png",ESPN (Latam 3)
+http://168.228.44.241:9997/play/a06p/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/espn-us.png",ESPN (Latam 4)
+http://181.209.194.253:8200/play/a031/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/espn-us.png",ESPN (Latam 5)
+http://181.209.194.253:8200/play/a04g/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/espn-us.png",ESPN (Latam 6)
+http://181.209.194.253:8200/play/a0gv/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/espn-us.png",ESPN (Latam 7)
+http://45.70.201.81:8000/play/a34g/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/espn-us.png",ESPN (Latam 8)
+http://186.189.215.34:5555/play/a031/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/espn-us.png",ESPN (Latam 9)
+http://186.189.215.34:5555/play/a04g/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/espn-us.png",ESPN (Latam 10)
+http://186.189.215.34:5555/play/a0gv/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/espn-us.png",ESPN (Latam 11)
+http://190.61.37.125:8000/play/a04f/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/espn-us.png",ESPN (Latam 12)
+http://190.61.37.125:8000/play/a07d/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/espn-2-us.png",ESPN 2 (Latam 1)
+http://181.209.194.253:8200/play/a032/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/espn-2-us.png",ESPN 2 (Latam 2)
+http://181.209.194.253:8200/play/a04h/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/espn-2-us.png",ESPN 2 (Latam 3)
+http://45.70.201.81:8000/play/a34h/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/espn-2-us.png",ESPN 2 (Latam 4)
+http://186.189.215.34:5555/play/a032/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/espn-2-us.png",ESPN 2 (Latam 5)
+http://186.189.215.34:5555/play/a04h/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/espn-2-us.png",ESPN 2 (Latam 6)
+http://190.61.37.125:8000/play/a04g/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/fox-sports-us.png",Fox Sports (Latam 1)
+http://186.33.57.100:8000/play/a21u/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/fox-sports-us.png",Fox Sports (Latam 2)
+http://181.209.194.253:8200/play/a058/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/fox-sports-us.png",Fox Sports (Latam 3)
+http://186.189.215.34:5555/play/a058/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/fox-sports-us.png",Fox Sports (Latam 4)
+http://181.119.215.61:8000/play/a0kj/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/gol-tv-us.png",Gol TV (Latam 1)
+http://45.70.201.81:8000/play/a34f/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/golf-channel-us.png",Golf Channel (Latam 1)
+http://181.119.215.61:8000/play/a04q/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/golf-channel-us.png",Golf Channel (Latam 2)
+http://181.119.215.61:8000/play/a0h1/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/golf-channel-us.png",Golf Channel (Latam 3)
+http://186.33.57.100:8000/play/a1ax/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/golf-channel-us.png",Golf Channel (Latam 4)
+http://181.209.194.253:8200/play/a01v/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/golf-channel-us.png",Golf Channel (Latam 5)
+http://168.194.204.40:8000/play/a03b/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/golf-channel-us.png",Golf Channel (Latam 6)
+http://186.189.215.34:5555/play/a01v/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/golf-channel-us.png",Golf Channel (Latam 7)
+http://190.61.37.125:8000/play/a00v/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/golf-channel-us.png",Golf Channel (Latam 8)
+http://190.61.37.125:8000/play/a06v/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/a-and-e-us.png",A&E (Latam 1)
+http://45.70.201.81:8000/play/a334/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/a-and-e-us.png",A&E (Latam 2)
+http://186.189.215.34:5555/play/a02w/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/a-and-e-us.png",A&E (Latam 3)
+http://190.61.37.125:8000/play/a04a/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/a-and-e-us.png",A&E (Latam 4)
+http://181.209.194.253:8200/play/a02w/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/amc-us.png",AMC (Latam 1)
+http://181.224.255.210:8001/play/a0f7/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/amc-us.png",AMC (Latam 2)
+http://181.224.255.210:8001/play/a0qn/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/amc-us.png",AMC (Latam 3)
+http://181.119.215.61:8000/play/a0gu/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/amc-us.png",AMC (Latam 4)
+http://190.61.42.218:9000/play/a069/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/amc-us.png",AMC (Latam 5)
+http://190.61.42.218:9000/play/a0cp/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/amc-us.png",AMC (Latam 6)
+http://186.33.57.100:8000/play/a2t0/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/amc-us.png",AMC (Latam 7)
+http://168.194.204.40:8000/play/a03c/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/amc-us.png",AMC (Latam 8)
+http://45.70.201.81:8000/play/a34y/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/amc-us.png",AMC (Latam 9)
+http://186.189.215.34:5555/play/a018/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/amc-us.png",AMC (Latam 10)
+http://186.189.215.34:5555/play/a01n/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/amc-us.png",AMC (Latam 11)
+http://186.189.215.34:5555/play/a0gg/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/amc-us.png",AMC (Latam 12)
+http://190.61.37.125:8000/play/a02f/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/amc-us.png",AMC (Latam 13)
+http://190.61.37.125:8000/play/a06n/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/amc-us.png",AMC (Latam 14)
+http://190.61.37.125:8000/play/a00n/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/amc-us.png",AMC (Latam 15)
+http://181.209.194.253:8200/play/a018/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/amc-us.png",AMC (Latam 16)
+http://181.209.194.253:8200/play/a01n/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/amc-us.png",AMC (Latam 17)
+http://181.209.194.253:8200/play/a0gg/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/cinemax-us.png",Cinemax (Latam 1)
+http://181.119.215.61:8000/play/a0il/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/cinemax-us.png",Cinemax (Latam 2)
+http://181.224.255.210:8001/play/a0mk/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/cinemax-us.png",Cinemax (Latam 3)
+http://190.61.42.218:9000/play/a01q/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/cinemax-us.png",Cinemax (Latam 4)
+http://186.33.57.100:8000/play/a2ap/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/cinemax-us.png",Cinemax (Latam 5)
+http://181.209.194.253:8200/play/a047/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/cinemax-us.png",Cinemax (Latam 6)
+http://168.194.204.40:8000/play/a01k/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/cinemax-us.png",Cinemax (Latam 7)
+http://45.70.201.81:8000/play/a34p/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/cinemax-us.png",Cinemax (Latam 8)
+http://186.189.215.34:5555/play/a047/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/cinemax-us.png",Cinemax (Latam 9)
+http://190.61.37.125:8000/play/a05f/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/fx-us.png",FX (Latam 1)
+http://181.209.194.253:8200/play/a024/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/fx-us.png",FX (Latam 2)
+http://45.70.201.81:8000/play/a335/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/fx-us.png",FX (Latam 3)
+http://186.189.215.34:5555/play/a024/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/fx-us.png",FX (Latam 4)
+http://190.61.37.125:8000/play/a03a/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/lifetime-us.png",Lifetime (Latam 1)
+http://181.119.215.61:8000/play/a057/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/lifetime-us.png",Lifetime (Latam 2)
+http://190.61.42.218:9000/play/a0c0/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/lifetime-us.png",Lifetime (Latam 3)
+http://181.209.194.253:8200/play/a012/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/lifetime-us.png",Lifetime (Latam 4)
+http://168.194.204.40:8000/play/a04e/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/lifetime-us.png",Lifetime (Latam 5)
+http://45.70.201.81:8000/play/a33a/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/lifetime-us.png",Lifetime (Latam 6)
+http://186.189.215.34:5555/play/a012/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/lifetime-us.png",Lifetime (Latam 7)
+http://190.61.37.125:8000/play/a028/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/tcm-us.png",TCM (Latam 1)
+http://181.119.215.61:8000/play/a0jw/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/tcm-us.png",TCM (Latam 2)
+http://181.224.255.210:8001/play/a0qw/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/tcm-us.png",TCM (Latam 3)
+http://190.61.42.218:9000/play/a00l/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/tcm-us.png",TCM (Latam 4)
+http://181.209.194.253:8200/play/a02h/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/tcm-us.png",TCM (Latam 5)
+http://168.194.204.40:8000/play/a03d/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/tcm-us.png",TCM (Latam 6)
+http://45.70.201.81:8000/play/a34n/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/tcm-us.png",TCM (Latam 7)
+http://186.189.215.34:5555/play/a02h/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/tcm-us.png",TCM (Latam 8)
+http://190.61.37.125:8000/play/a03o/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/tnt-us.png",TNT (Latam 1)
+http://181.119.215.61:8000/play/a0hu/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/tnt-us.png",TNT (Latam 2)
+http://181.209.194.253:8200/play/a017/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/tnt-us.png",TNT (Latam 3)
+http://181.209.194.253:8200/play/a03c/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/tnt-us.png",TNT (Latam 4)
+http://45.70.201.81:8000/play/a34o/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/tnt-us.png",TNT (Latam 5)
+http://186.189.215.34:5555/play/a017/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/tnt-us.png",TNT (Latam 6)
+http://186.189.215.34:5555/play/a03c/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/tnt-us.png",TNT (Latam 7)
+http://190.61.37.125:8000/play/a02e/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/tnt-us.png",TNT (Latam 8)
+http://190.61.37.125:8000/play/a066/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/trutv-us.png",TruTV (Latam 1)
+http://181.119.215.61:8000/play/a054/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/usa-network-us.png",USA Network (Latam 1)
+http://168.194.204.40:8000/play/a03g/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/hbo-us.png",HBO (Latam 1)
+http://181.224.255.210:8001/play/a0f161/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/hbo-us.png",HBO (Latam 2)
+http://181.119.215.61:8000/play/a0l2/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/hbo-us.png",HBO (Latam 3)
+http://190.61.42.218:9000/play/a049/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/hbo-us.png",HBO (Latam 4)
+http://181.209.194.253:8200/play/a05q/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/hbo-us.png",HBO (Latam 5)
+http://186.189.215.34:5555/play/a05q/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/hbo-us.png",HBO (Latam 6)
+http://190.61.37.125:8000/play/a01g/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/hbo-family-us.png",HBO Family (Latam 1)
+http://181.224.255.210:8001/play/a0nv/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/hbo-family-us.png",HBO Family (Latam 2)
+http://181.119.215.61:8000/play/a0l5/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/hbo-family-us.png",HBO Family (Latam 3)
+http://190.61.42.218:9000/play/a02s/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/hbo-family-us.png",HBO Family (Latam 4)
+http://186.33.57.100:8000/play/a1g1/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/hbo-family-us.png",HBO Family (Latam 5)
+http://181.209.194.253:8200/play/a05t/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/hbo-family-us.png",HBO Family (Latam 6)
+http://168.194.204.40:8000/play/a04i/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/hbo-family-us.png",HBO Family (Latam 7)
+http://186.189.215.34:5555/play/a05t/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/hbo-family-us.png",HBO Family (Latam 8)
+http://190.61.37.125:8000/play/a01j/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/hbo-signature-us.png",HBO Signature (Latam 1)
+http://181.224.255.210:8001/play/a0re/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/hbo-signature-us.png",HBO Signature (Latam 2)
+http://168.194.204.40:8000/play/a03m/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/food-network-us.png",Food Network (Latam 1)
+http://181.224.255.210:8001/play/a0om/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/food-network-us.png",Food Network (Latam 2)
+http://190.61.42.218:9000/play/a00j/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/food-network-us.png",Food Network (Latam 3)
+http://181.209.194.253:8200/play/a0ea/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/food-network-us.png",Food Network (Latam 4)
+http://186.189.215.34:5555/play/a0ea/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/food-network-us.png",Food Network (Latam 5)
+http://190.61.37.125:8000/play/a056/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/hgtv-us.png",HGTV (Latam 1)
+http://181.224.255.210:8001/play/a0mp/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/hgtv-us.png",HGTV (Latam 2)
+http://190.61.42.218:9000/play/a05p/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/hgtv-us.png",HGTV (Latam 3)
+http://186.33.57.100:8000/play/a1hs/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/hgtv-us.png",HGTV (Latam 4)
+http://168.194.204.40:8000/play/a03s/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/hgtv-us.png",HGTV (Latam 5)
+http://45.70.201.81:8000/play/a352/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/tlc-us.png",TLC (Latam 1)
+http://181.119.215.61:8000/play/a0hh/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/tlc-us.png",TLC (Latam 2)
+http://181.224.255.210:8001/play/a0mn/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/tlc-us.png",TLC (Latam 3)
+http://190.61.42.218:9000/play/a01g/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/tlc-us.png",TLC (Latam 4)
+http://181.209.194.253:8200/play/a030/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/tlc-us.png",TLC (Latam 5)
+http://186.189.215.34:5555/play/a030/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/tlc-us.png",TLC (Latam 6)
+http://190.61.37.125:8000/play/a04e/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/boomerang-us.png",Boomerang (Latam 1)
+http://181.119.215.61:8000/play/a0g0/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/cartoon-network-us.png",Cartoon Network (Latam 1)
+http://181.224.255.210:8001/play/a0py/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/cartoon-network-us.png",Cartoon Network (Latam 2)
+http://190.61.42.218:9000/play/a08b/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/cartoon-network-us.png",Cartoon Network (Latam 3)
+http://45.70.201.81:8000/play/a33u/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/cartoon-network-us.png",Cartoon Network (Latam 4)
+http://186.189.215.34:5555/play/a05p/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/cartoon-network-us.png",Cartoon Network (Latam 5)
+http://190.61.37.125:8000/play/a01f/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/cartoon-network-us.png",Cartoon Network (Latam 6)
+http://190.61.37.125:8000/play/a01u/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/cartoon-network-us.png",Cartoon Network (Latam 7)
+http://181.209.194.253:8200/play/a05p/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/disney-channel-us.png",Disney Channel (Latam 1)
+http://181.224.255.210:8001/play/a0oe/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/disney-channel-us.png",Disney Channel (Latam 2)
+http://190.61.42.218:9000/play/a05y/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/disney-channel-us.png",Disney Channel (Latam 3)
+http://186.33.57.100:8000/play/a2b1/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/disney-jr-us.png",Disney Jr (Latam 1)
+http://181.224.255.210:8001/play/a0ny/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/disney-jr-us.png",Disney Jr (Latam 2)
+http://181.224.200.5:2277/play/a0dm/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/disney-jr-us.png",Disney Jr (Latam 3)
+http://181.119.215.61:8000/play/a0g1/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/disney-jr-us.png",Disney Jr (Latam 4)
+http://190.61.42.218:9000/play/a00z/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/disney-jr-us.png",Disney Jr (Latam 5)
+http://181.209.194.253:8200/play/a00t/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/disney-jr-us.png",Disney Jr (Latam 6)
+http://45.70.201.81:8000/play/a33l/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/disney-jr-us.png",Disney Jr (Latam 7)
+http://186.189.215.34:5555/play/a00t/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/disney-jr-us.png",Disney Jr (Latam 8)
+http://190.61.37.125:8000/play/a01x/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/nick-jr-us.png",Nick Jr (Latam 1)
+http://181.224.255.210:8001/play/a0mm/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/nick-jr-us.png",Nick Jr (Latam 2)
+http://190.61.42.218:9000/play/a01u/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/nick-jr-us.png",Nick Jr (Latam 3)
+http://181.209.194.253:8200/play/a00r/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/nick-jr-us.png",Nick Jr (Latam 4)
+http://45.70.201.81:8000/play/a33m/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/nick-jr-us.png",Nick Jr (Latam 5)
+http://186.189.215.34:5555/play/a00r/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/nick-jr-us.png",Nick Jr (Latam 6)
+http://168.194.204.40:8000/play/a04k/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/nick-us.png",Nickelodeon (Latam 1)
+http://181.224.255.210:8001/play/a0ol/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/nick-us.png",Nickelodeon (Latam 2)
+http://181.224.200.5:2277/play/a0bm/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/nick-us.png",Nickelodeon (Latam 3)
+http://190.61.42.218:9000/play/a02n/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/nick-us.png",Nickelodeon (Latam 4)
+http://186.33.57.100:8000/play/a2n6/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/nick-us.png",Nickelodeon (Latam 5)
+http://168.194.204.40:8000/play/a01m/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/animal-planet-us.png",Animal Planet (Latam 1)
+http://181.224.255.210:8001/play/a0lz/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/animal-planet-us.png",Animal Planet (Latam 2)
+http://181.119.215.61:8000/play/a0gq/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/animal-planet-us.png",Animal Planet (Latam 3)
+http://181.224.200.5:2277/play/a00r/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/animal-planet-us.png",Animal Planet (Latam 4)
+http://190.61.42.218:9000/play/a07x/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/animal-planet-us.png",Animal Planet (Latam 5)
+http://186.33.57.100:8000/play/a1w9/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/animal-planet-us.png",Animal Planet (Latam 6)
+http://45.70.201.81:8000/play/a359/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/animal-planet-us.png",Animal Planet (Latam 7)
+http://186.189.215.34:5555/play/a02y/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/animal-planet-us.png",Animal Planet (Latam 8)
+http://186.189.215.34:5555/play/a01j/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/animal-planet-us.png",Animal Planet (Latam 9)
+http://190.61.37.125:8000/play/a04c/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/animal-planet-us.png",Animal Planet (Latam 10)
+http://190.61.37.125:8000/play/a06j/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/animal-planet-us.png",Animal Planet (Latam 11)
+http://181.209.194.253:8200/play/a02y/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/animal-planet-us.png",Animal Planet (Latam 12)
+http://181.209.194.253:8200/play/a01j/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/discovery-channel-us.png",Discovery Channel (Latam 1)
+http://181.224.255.210:8001/play/a0m0/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/discovery-channel-us.png",Discovery Channel (Latam 2)
+http://181.119.215.61:8000/play/a0kn/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/discovery-channel-us.png",Discovery Channel (Latam 3)
+http://181.224.200.5:2277/play/a00t/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/discovery-channel-us.png",Discovery Channel (Latam 4)
+http://190.61.42.218:9000/play/a05k/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/discovery-channel-us.png",Discovery Channel (Latam 5)
+http://186.33.57.100:8000/play/a1yv/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/discovery-channel-us.png",Discovery Channel (Latam 6)
+http://181.209.194.253:8200/play/a02x/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/discovery-channel-us.png",Discovery Channel (Latam 7)
+http://181.209.194.253:8200/play/a04n/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/discovery-channel-us.png",Discovery Channel (Latam 8)
+http://168.194.204.40:8000/play/a055/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/discovery-channel-us.png",Discovery Channel (Latam 9)
+http://45.70.201.81:8000/play/a357/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/discovery-channel-us.png",Discovery Channel (Latam 10)
+http://186.189.215.34:5555/play/a02x/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/discovery-channel-us.png",Discovery Channel (Latam 11)
+http://186.189.215.34:5555/play/a04n/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/discovery-channel-us.png",Discovery Channel (Latam 12)
+http://190.61.37.125:8000/play/a04b/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/history-us.png",History (Latam 1)
+http://181.119.215.61:8000/play/a0jp/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/history-us.png",History (Latam 2)
+https://ssai.aniview.com/api/v1/hls/stream.m3u8?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]&AV_HEIGHT=[ADS.H]&AV_APPNAME=[ADS.APP_NAME]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_CCPA=[ADS.US_PRIVACY]&AV_GDPR=[ADS.GDPR]&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_URL=&AV_CONTENT_TITLE=&AV_CONTENT_EPISODE=&AV_CONTENT_SERIES=&AV_CONTENT_SEASON=&AV_CONTENT_KEYWORDS=&AV_CONTENT_NETWORK=&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_LENGTH=&AV_CONTENT_RATING=R&AV_VAUTH=[ADS.VAUTH]&AV_DNT=[ADS.DNT]&Content_Id=[ADS.ADS_CONTENTID]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_OSVERS=[ADS.DEVICE_OSV]&AVS_SSAIID=67cede90e833e0c0d606b95b&AV_CONTENT_LANGUAGE=sp&AV_CONTENT_GENERE=Entertainment&AV_CONTENT_CAT=IAB1&AV_CONTENT_RATING=TV-G&AV_CLIENT_SECTION=historiayvida_lovetv&content_channel_name=Historia%20y%20vida&content_livestream=1&ads.vidaa_ads_param=1190602996&ads.vidaa_ads_contentType=600007&ads.vidaa_ads_contentId=8011
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/history-us.png",History (Latam 3)
+http://181.224.255.210:8001/play/a0qh/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/history-us.png",History (Latam 4)
+http://181.224.255.210:8001/play/a0m1/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/history-us.png",History (Latam 5)
+http://181.224.200.5:2277/play/a01b/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/history-us.png",History (Latam 6)
+http://181.224.200.5:2277/play/a02b/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/history-us.png",History (Latam 7)
+http://181.119.215.61:8000/play/a05c/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/history-us.png",History (Latam 8)
+http://181.119.215.61:8000/play/a0gk/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/history-us.png",History (Latam 9)
+http://190.61.42.218:9000/play/a05b/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/history-us.png",History (Latam 10)
+http://186.33.57.100:8000/play/a2k9/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/history-us.png",History (Latam 11)
+http://181.209.194.253:8200/play/a027/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/history-us.png",History (Latam 12)
+http://181.209.194.253:8200/play/a02z/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/history-us.png",History (Latam 13)
+http://181.209.194.253:8200/play/a01e/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/history-us.png",History (Latam 14)
+http://45.70.201.81:8000/play/a35a/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/history-us.png",History (Latam 15)
+http://45.70.201.81:8000/play/a35b/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/history-us.png",History (Latam 16)
+http://186.189.215.34:5555/play/a027/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/history-us.png",History (Latam 17)
+http://186.189.215.34:5555/play/a02z/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/history-us.png",History (Latam 18)
+http://186.189.215.34:5555/play/a01e/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/history-us.png",History (Latam 19)
+http://190.61.37.125:8000/play/a04d/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/history-us.png",History (Latam 20)
+http://190.61.37.125:8000/play/a02l/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/national-geographic-us.png",National Geographic  (Latam 1)
+http://181.209.194.253:8200/play/a011/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/national-geographic-us.png",National Geographic  (Latam 2)
+http://186.189.215.34:5555/play/a011/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/national-geographic-us.png",National Geographic  (Latam 3)
+http://190.61.37.125:8000/play/a027/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/fuse-us.png",Fuse (Opción 1)
+http://23.237.104.106:8080/USA_FUSE/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 1)
+http://23.237.104.106:8080/USA_MTV/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 2)
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5ca672f515a62078d2ec0ad2/master.m3u8?advertisingId=&appName=web&appStoreUrl=&appVersion=DNT&app_name=&architecture=&buildVersion=&deviceDNT=0&deviceId=5ca672f515a62078d2ec0ad2&deviceLat=&deviceLon=&deviceMake=web&deviceModel=web&deviceType=web&deviceVersion=DNT&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false&sid=178&terminate=false&userId=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 3)
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5ca6899a37b88b269472ea4b/master.m3u8?advertisingId=&appName=web&appStoreUrl=&appVersion=DNT&app_name=&architecture=&buildVersion=&deviceDNT=0&deviceId=5ca6899a37b88b269472ea4b&deviceLat=&deviceLon=&deviceMake=web&deviceModel=web&deviceType=web&deviceVersion=DNT&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false&sid=330&terminate=false&userId=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 4)
+http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 5)
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5d14fdb8ca91eedee1633117/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 6)
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5d14fd1a252d35decbc4080c/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 7)
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5d3609cd6a6c78d7672f2a81/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 8)
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5ca6899a37b88b269472ea4b/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 9)
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5cf96d351652631e36d4331f/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 10)
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5ca672f515a62078d2ec0ad2/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 11)
+http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5ca672f515a62078d2ec0ad2/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2a29f2-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=21f0e654-cec9-4722-a81b-dd17d02581d3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 12)
+https://jmp2.uk/plu-6047fbdbbb776a0007e7f2ff.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 13)
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5f1ab3c7778230000735cf41/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&content_rating=ROKU_ADS_CONTENT_RATING
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 14)
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5f1ab9c6d8f1300007f54e30/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&content_rating=ROKU_ADS_CONTENT_RATING
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 15)
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/600169ec77e6f70008fa9cf0/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&content_rating=ROKU_ADS_CONTENT_RATING
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 16)
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5f98537a5a4341000733aefe/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&content_rating=ROKU_ADS_CONTENT_RATING
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 17)
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/600ae79fa46e17000794e84c/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&content_rating=ROKU_ADS_CONTENT_RATING
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 18)
+http://38.190.100.202:8000/play/a011/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 19)
+http://181.224.255.210:8001/play/a0f9/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 20)
+https://tvsen6.aynaott.com/mtv/index.m3u8?e=1784102610&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=b99f4b905260714794250d1410a936a2
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 21)
+http://190.61.42.218:9000/play/a00i/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 22)
+http://186.33.57.100:8000/play/a1wc/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 23)
+https://mumbai-edge.smartplaytv.in/MTV/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 24)
+https://stream.ashokadigital.net/mtvlive/mtvlive/index.m3u8?origin=github.com/amazeyourself
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 25)
+https://ipcloud.live/mtv/menhd/index.m3u8?origin=github.com/amazeyourself
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 26)
+http://168.194.204.40:8000/play/a03u/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 27)
+http://45.4.92.118:9090/play/a04g/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 28)
+https://stream.ashokadigital.net/mtvlive/mtvlive/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 29)
+http://158.172.217.18:8000/play/a033/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 30)
+https://jmp2.uk/plu-5ca672f515a62078d2ec0ad2.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 31)
+https://jmp2.uk/plu-5d14fdb8ca91eedee1633117.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 32)
+https://ipcloud.live/mtv/menhd/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 33)
+https://jmp2.uk/plu-5d14fd1a252d35decbc4080c.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 34)
+https://jmp2.uk/plu-5d3609cd6a6c78d7672f2a81.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 35)
+https://jmp2.uk/plu-685136fb33a52de120bbb086.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 36)
+https://jmp2.uk/plu-685139b0f7d8b74b62f41c96.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 37)
+https://jmp2.uk/plu-685137f4a1e091e16f2dd471.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 38)
+https://jmp2.uk/plu-68513950f212bedacf8ec48f.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 39)
+https://jmp2.uk/plu-5f1ab3c7778230000735cf41.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 40)
+https://jmp2.uk/plu-604f81a49ef73300070e554f.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 41)
+https://jmp2.uk/plu-600169ec77e6f70008fa9cf0.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 42)
+https://jmp2.uk/plu-6130d8dc943001000708548d.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 43)
+https://jmp2.uk/plu-5db6a697d5f34a000934cd13.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 44)
+https://jmp2.uk/plu-5cffcf5686dfe15595fb3f56.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 45)
+https://jmp2.uk/plu-5caf330ea5068259a32320fd.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 46)
+https://jmp2.uk/plu-645111f1d8436e00081bb2bd.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 47)
+https://jmp2.uk/plu-66a01e07d2d50d0008100d6a.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 48)
+https://jmp2.uk/stvp-CHAJ700010NR
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 49)
+https://jmp2.uk/stvp-CHAJ700002UB
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 50)
+https://jmp2.uk/stvp-ESAJ3800006TT
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 51)
+https://jmp2.uk/stvp-ESAJ380000226
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 52)
+https://jmp2.uk/stvp-CHAK3504517A
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 53)
+https://jmp2.uk/stvp-DEAK3504502A
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 54)
+https://jmp2.uk/stvp-ATAJ7000105F
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 55)
+https://jmp2.uk/stvp-ATAJ700002OG
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 56)
+https://jmp2.uk/stvp-DEAJ7000105I
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 57)
+https://jmp2.uk/stvp-DEAJ7000033P
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 58)
+https://jmp2.uk/stvp-ESAJ3800003LX
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 59)
+https://jmp2.uk/stvp-USBA3000093U
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 60)
+https://jmp2.uk/stvp-ATAK3504517A
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-us.png",MTV (Opción 61)
+https://jmp2.uk/stvp-FRAJ38000050Z
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/mtv-classic-us.png",MTV Classic (Opción 1)
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f779951372da90007fd45e8/master.m3u8?advertisingId=&appName=web&appVersion=9.1.2&deviceDNT=0&deviceId=c07aa5dc-bcce-40d3-82db-21dfc0bf34c1&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0&sid=bfb96018-169f-4f7b-be1e-6df38a6e50ff&userId=&serverSideAds=true
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/nick-music-us.png",Nick Music (Opción 1)
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5873fc21cad696fb37aa9054/master.m3u8?advertisingId=&appName=web&appVersion=9.1.2&deviceDNT=0&deviceId=32a5b717-c7ab-4bf3-ad46-de45ab7efe2b&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0&sid=9afd5b95-0840-47c6-8824-d9d574212702&userId=&serverSideAds=true
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/nick-music-us.png",Nick Music (Opción 2)
+http://181.224.255.210:8001/play/a0qj/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/revolt-us.png",Revolt (Opción 1)
+http://23.237.104.106:8080/USA_REVOLT/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/revolt-us.png",Revolt (Opción 2)
+https://s11host3.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config14/playlist.m3u8?ads.cdnhost=s11host3.localnow.api.cms.amdvids.com&ads.playbackid=D61275C2-8B37-41A8-9132-126D84A65ED6&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=D61275C2-8B37-41A8-9132-126D84A65ED6&ads.n4=content_name&ads.v4=REVOLT%20Mixtape&ads.n21=url&ads.v21=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n22=pos&ads.v22=midroll&ads.n23=channel_id&ads.v23=D61275C2-8B37-41A8-9132-126D84A65ED6&ads.n24=content_custom_1_param&ads.v24=D61275C2-8B37-41A8-9132-126D84A65ED6&ads.n25=app_bundle&ads.v25=&ads.n26=ifa_type&ads.v26=&ads.n27=channel_genre&ads.v27=Entertainment&ads.n28=content_custom_3_param&ads.v28=channel&ads.n29=channel_language&ads.v29=en&ads.n30=device_type&ads.v30=&ads.n31=channel_ext_id&ads.v31=&ads.n32=ip&ads.v32=187.14.239.54&ads.n33=gpp_sid&ads.v33=&ads.n34=device_model&ads.v34=&ads.n35=content_type&ads.v35=channel&ads.n36=ua&ads.v36=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n37=channel_company_id&ads.v37=AMDP500576&ads.n38=did&ads.v38=&ads.n39=device_make&ads.v39=&ads.n40=app_store_url&ads.v40=&ads.n41=h&ads.v41=1080&ads.n42=content_provider&ads.v42=revolt-mixtape&ads.n43=cust_devicename&ads.v43=desktop_web&ads.n44=channel_corp&ads.v44=Revolt%20Media&ads.n45=content_producer_name&ads.v45=Revolt%20Media&ads.n46=app_name&ads.v46=&ads.n47=channel_brand_id&ads.v47=AMDB013716&ads.n48=channel_title&ads.v48=REVOLT%20Mixtape&ads.n49=content_custom_2_param&ads.v49=AMDB013716&ads.n50=gpp&ads.v50=&ads.n51=channel_name&ads.v51=REVOLT%20Mixtape&ads.n52=network_name&ads.v52=revolt-mixtape&ads.n53=dnt&ads.v53=&ads.n54=channel_rating&ads.v54=TV-PG&ads.n55=content_livestream&ads.v55=1&ads.n56=us_privacy&ads.v56=1NYY&ads.n57=app_version&ads.v57=0.0.0&ads.n58=w&ads.v58=1920
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/vh1-us.png",VH1 (Opción 1)
+http://23.237.104.106:8080/USA_VH1/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/vh1-us.png",VH1 (Opción 2)
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5d71561df6f2e6d0b6493bf5/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/vh1-us.png",VH1 (Opción 3)
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5d7154fa8326b6ce4ec31f2e/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/vh1-us.png",VH1 (Opción 4)
+https://jmp2.uk/plu-66abefe5d2d50d00082c7d12.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/espn-deportes-us.png",ESPN Deportes (ES 1)
+http://168.228.194.242:48002/play/a0of/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/estrella-tv-us.png",EstrellaTV (ES 1)
+https://estrellatv-glewed.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/estrella-tv-us.png",EstrellaTV (ES 2)
+https://dbrb49pjoymg4.cloudfront.net/10001/99991746/hls/xumo.m3u8?includeAssetTags=true&ads.xumo_channelId=99991746&ads._fw_ifa_type=[IFA_TYPE]&ads._fw_did=[IFA]&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads.asnw=&ads.caid=EstrellaTV&ads.csid=xumo_[PLATFORM]_EstrellaTV_ssai&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads.genre=[CONTENT_IMDB_GENRE]&ads._fw_content_category=[IAB_content_category]&ads._fw_content_language=es&ads._fw_content_genre=[content_genre]&ads._fw_content_rating=[content_rating]&ads.xumo_contentId=2488&ads.xumo_contentName=EstrellaTV&ads.xumo_providerId=2488&ads.xumo_providerName=EstrellaTV&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads.channelId=99991746&ads.xumo_platform=[PLATFORM]&ads.site_id=[publica_site_id]&ads.appName=xumo&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/estrella-tv-us.png",EstrellaTV (ES 3)
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5cf0622da00ca1e2f6fac712/master.m3u8?advertisingId=&appName=web&appVersion=9.1.2&deviceDNT=0&deviceId=fef9c746-998f-467c-9032-f0fe3069f18f&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0&sid=eb97accc-c9d4-4724-99c0-855ebf60b305&userId=&serverSideAds=true
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/estrella-tv-us.png",EstrellaTV (ES 4)
+https://dbrb49pjoymg4.cloudfront.net/10001/99991746/hls/xumo.m3u8?includeAssetTags=true&ads.xumo_channelId=99991746&ads._fw_ifa_type=&ads._fw_did=c87d24c9-34f1-49e5-b4b1-ac98fd424fd0&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=EstrellaTV&ads.csid=xumo_web_EstrellaTV_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=es&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=2488&ads.xumo_contentName=EstrellaTV&ads.xumo_providerId=2488&ads.xumo_providerName=EstrellaTV&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991746&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/estrella-tv-us.png",EstrellaTV (ES 5)
+https://dbrb49pjoymg4.cloudfront.net/10001/99991746/hls/xumo.m3u8?includeAssetTags=true&ads.xumo_channelId=99991746&ads._fw_ifa_type=&ads._fw_did=47139ad0-4b0d-447d-aff4-5c4172240c3b&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=EstrellaTV&ads.csid=xumo_web_EstrellaTV_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=es&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=2488&ads.xumo_contentName=EstrellaTV&ads.xumo_providerId=2488&ads.xumo_providerName=EstrellaTV&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991746&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/estrella-tv-us.png",EstrellaTV (ES 6)
+https://dbrb49pjoymg4.cloudfront.net/10001/99991746/hls/xumo.m3u8?includeAssetTags=true&ads.xumo_channelId=99991746&ads._fw_ifa_type=&ads._fw_did=84a85234-0c66-4eda-b9b6-dc9d57218809&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=EstrellaTV&ads.csid=xumo_web_EstrellaTV_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=es&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=2488&ads.xumo_contentName=EstrellaTV&ads.xumo_providerId=2488&ads.xumo_providerName=EstrellaTV&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991746&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/estrella-tv-us.png",EstrellaTV (ES 7)
+https://dbrb49pjoymg4.cloudfront.net/10001/99991746/hls/xumo.m3u8?includeAssetTags=true&ads.xumo_channelId=99991746&ads._fw_ifa_type=&ads._fw_did=9b8cf1cb-c317-4722-b994-4eacd46ed5de&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=EstrellaTV&ads.csid=xumo_web_EstrellaTV_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=es&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=2488&ads.xumo_contentName=EstrellaTV&ads.xumo_providerId=2488&ads.xumo_providerName=EstrellaTV&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991746&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/estrella-tv-us.png",EstrellaTV (ES 8)
+https://dbrb49pjoymg4.cloudfront.net/10001/99991746/hls/xumo.m3u8?includeAssetTags=true&ads.xumo_channelId=99991746&ads._fw_ifa_type=&ads._fw_did=91eb883f-0676-42ee-947c-acafc9732e47&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=EstrellaTV&ads.csid=xumo_web_EstrellaTV_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=es&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=2488&ads.xumo_contentName=EstrellaTV&ads.xumo_providerId=2488&ads.xumo_providerName=EstrellaTV&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991746&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/estrella-tv-us.png",EstrellaTV (ES 9)
+https://dbrb49pjoymg4.cloudfront.net/10001/99991746/hls/xumo.m3u8?includeAssetTags=true&ads.xumo_channelId=99991746&ads._fw_ifa_type=&ads._fw_did=d845c2fe-7540-45be-906c-d76e41cbb82c&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=EstrellaTV&ads.csid=xumo_web_EstrellaTV_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=es&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=2488&ads.xumo_contentName=EstrellaTV&ads.xumo_providerId=2488&ads.xumo_providerName=EstrellaTV&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991746&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/estrella-tv-us.png",EstrellaTV (ES 10)
+https://dbrb49pjoymg4.cloudfront.net/10001/99991746/hls/xumo.m3u8?includeAssetTags=true&ads.xumo_channelId=99991746&ads._fw_ifa_type=&ads._fw_did=7c63a9fa-a070-428a-9fef-8ebce591a472&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=EstrellaTV&ads.csid=xumo_web_EstrellaTV_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=es&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=2488&ads.xumo_contentName=EstrellaTV&ads.xumo_providerId=2488&ads.xumo_providerName=EstrellaTV&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991746&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/estrella-tv-us.png",EstrellaTV (ES 11)
+https://dbrb49pjoymg4.cloudfront.net/10001/99991746/hls/xumo.m3u8?includeAssetTags=true&ads.xumo_channelId=99991746&ads._fw_ifa_type=&ads._fw_did=3f490694-dbba-4b84-a2fd-e29171b843b2&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=EstrellaTV&ads.csid=xumo_web_EstrellaTV_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=es&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=2488&ads.xumo_contentName=EstrellaTV&ads.xumo_providerId=2488&ads.xumo_providerName=EstrellaTV&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991746&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/estrella-tv-us.png",EstrellaTV (ES 12)
+https://dbrb49pjoymg4.cloudfront.net/10001/99991746/hls/xumo.m3u8?includeAssetTags=true&ads.xumo_channelId=99991746&ads._fw_ifa_type=&ads._fw_did=390a167b-99c5-4bfe-b782-63aaaff441b9&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=EstrellaTV&ads.csid=xumo_web_EstrellaTV_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=es&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=2488&ads.xumo_contentName=EstrellaTV&ads.xumo_providerId=2488&ads.xumo_providerName=EstrellaTV&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991746&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/estrella-tv-us.png",EstrellaTV (ES 13)
+https://dbrb49pjoymg4.cloudfront.net/10001/99991746/hls/xumo.m3u8?includeAssetTags=true&ads.xumo_channelId=99991746&ads._fw_ifa_type=&ads._fw_did=d6c6fe01-0c71-4ba2-8ed2-6e1dd4ac53c6&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=EstrellaTV&ads.csid=xumo_web_EstrellaTV_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=es&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=2488&ads.xumo_contentName=EstrellaTV&ads.xumo_providerId=2488&ads.xumo_providerName=EstrellaTV&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991746&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/estrella-tv-us.png",EstrellaTV (ES 14)
+https://dbrb49pjoymg4.cloudfront.net/10001/99991746/hls/xumo.m3u8?includeAssetTags=true&ads.xumo_channelId=99991746&ads._fw_ifa_type=&ads._fw_did=e6ecf532-8e3a-4a22-8c1a-57536fade1f8&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=EstrellaTV&ads.csid=xumo_web_EstrellaTV_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=es&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=2488&ads.xumo_contentName=EstrellaTV&ads.xumo_providerId=2488&ads.xumo_providerName=EstrellaTV&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991746&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/estrella-tv-us.png",EstrellaTV (ES 15)
+https://dbrb49pjoymg4.cloudfront.net/10001/99991746/hls/xumo.m3u8?includeAssetTags=true&ads.xumo_channelId=99991746&ads._fw_ifa_type=&ads._fw_did=e392506c-5f7b-453f-8c98-6b22bfde13be&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=EstrellaTV&ads.csid=xumo_web_EstrellaTV_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=es&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=2488&ads.xumo_contentName=EstrellaTV&ads.xumo_providerId=2488&ads.xumo_providerName=EstrellaTV&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991746&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/estrella-tv-us.png",EstrellaTV (ES 16)
+https://dbrb49pjoymg4.cloudfront.net/10001/99991746/hls/xumo.m3u8?includeAssetTags=true&ads.xumo_channelId=99991746&ads._fw_ifa_type=&ads._fw_did=57612943-5306-40ca-9096-603c20b32a83&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=EstrellaTV&ads.csid=xumo_web_EstrellaTV_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=es&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=2488&ads.xumo_contentName=EstrellaTV&ads.xumo_providerId=2488&ads.xumo_providerName=EstrellaTV&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991746&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/estrella-tv-us.png",EstrellaTV (ES 17)
+https://dbrb49pjoymg4.cloudfront.net/10001/99991746/hls/xumo.m3u8?includeAssetTags=true&ads.xumo_channelId=99991746&ads._fw_ifa_type=&ads._fw_did=96161173-f0c5-4d50-89af-ada5af2f905a&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=EstrellaTV&ads.csid=xumo_web_EstrellaTV_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=es&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=2488&ads.xumo_contentName=EstrellaTV&ads.xumo_providerId=2488&ads.xumo_providerName=EstrellaTV&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991746&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/estrella-tv-us.png",EstrellaTV (ES 18)
+https://dbrb49pjoymg4.cloudfront.net/10001/99991746/hls/xumo.m3u8?includeAssetTags=true&ads.xumo_channelId=99991746&ads._fw_ifa_type=&ads._fw_did=2ccf669d-b4e9-4519-b49c-b29b1934be1e&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=EstrellaTV&ads.csid=xumo_web_EstrellaTV_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=es&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=2488&ads.xumo_contentName=EstrellaTV&ads.xumo_providerId=2488&ads.xumo_providerName=EstrellaTV&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991746&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/estrella-tv-us.png",EstrellaTV (ES 19)
+https://dbrb49pjoymg4.cloudfront.net/10001/99991746/hls/xumo.m3u8?includeAssetTags=true&ads.xumo_channelId=99991746&ads._fw_ifa_type=&ads._fw_did=716243f0-27a0-4322-8345-6328de0c07b5&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=EstrellaTV&ads.csid=xumo_web_EstrellaTV_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=es&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=2488&ads.xumo_contentName=EstrellaTV&ads.xumo_providerId=2488&ads.xumo_providerName=EstrellaTV&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991746&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/estrella-tv-us.png",EstrellaTV (ES 20)
+https://dbrb49pjoymg4.cloudfront.net/10001/99991746/hls/xumo.m3u8?includeAssetTags=true&ads.xumo_channelId=99991746&ads._fw_ifa_type=&ads._fw_did=c5041ba5-5dd6-4218-b368-1622a0f25ee4&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=EstrellaTV&ads.csid=xumo_web_EstrellaTV_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=es&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=2488&ads.xumo_contentName=EstrellaTV&ads.xumo_providerId=2488&ads.xumo_providerName=EstrellaTV&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991746&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/estrella-tv-us.png",EstrellaTV (ES 21)
+https://dbrb49pjoymg4.cloudfront.net/10001/99991746/hls/xumo.m3u8?includeAssetTags=true&ads.xumo_channelId=99991746&ads._fw_ifa_type=&ads._fw_did=3c4a7851-44b7-4583-ab13-ac67e8014eba&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=EstrellaTV&ads.csid=xumo_web_EstrellaTV_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=es&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=2488&ads.xumo_contentName=EstrellaTV&ads.xumo_providerId=2488&ads.xumo_providerName=EstrellaTV&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991746&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/estrella-tv-us.png",EstrellaTV (ES 22)
+https://dbrb49pjoymg4.cloudfront.net/10001/99991746/hls/xumo.m3u8?includeAssetTags=true&ads.xumo_channelId=99991746&ads._fw_ifa_type=&ads._fw_did=ddfc3305-d688-47e0-b5f2-9dfa6aa87a29&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=EstrellaTV&ads.csid=xumo_web_EstrellaTV_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=es&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=2488&ads.xumo_contentName=EstrellaTV&ads.xumo_providerId=2488&ads.xumo_providerName=EstrellaTV&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991746&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/estrella-tv-us.png",EstrellaTV (ES 23)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00567-estrellamedia-estrellatv-tablo/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/estrella-tv-us.png",EstrellaTV (ES 24)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00567-estrellamedia-estrellatv-estrellamedia/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/estrella-tv-us.png",EstrellaTV (ES 25)
+https://dbrb49pjoymg4.cloudfront.net/10001/99991746/hls/xumo.m3u8?includeAssetTags=true&ads.xumo_channelId=99991746&ads._fw_ifa_type=&ads._fw_did=cea282d2-198c-4ee0-a2c2-8531abf9815f&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=EstrellaTV&ads.csid=xumo_web_EstrellaTV_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=es&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=2488&ads.xumo_contentName=EstrellaTV&ads.xumo_providerId=2488&ads.xumo_providerName=EstrellaTV&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991746&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/estrella-tv-us.png",EstrellaTV (ES 26)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00567-estrellamedia-estrellatv-distrotv/playlist.m3u8??c_producer=EstrellaTV&dnt=__LIMIT_AD_TRACKING__&app_bundle=__APP_BUNDLE__&app_name=__APP_NAME__&app_store_url=__STORE_URL__&did=__DEVICE_ID__&app_domain=__APP_DOMAIN__&device_make=__DEVICE_MAKE__=&device_model=&us_privacy=__IS_CCPA__&coppa=0&ads.gdprConsent=__GDPR_CONSENT__&ads.islive=1&ads.streamtype=live&ads.vf=0VE9BmsUndO
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/estrella-tv-us.png",EstrellaTV (ES 27)
+https://jmp2.uk/plu-5cf0622da00ca1e2f6fac712.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/estrella-tv-us.png",EstrellaTV (ES 28)
+https://jmp2.uk/rok-91dff2b8a62b5fe1bdf64de721032cba.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 1)
+http://190.60.46.156:8089/TELEMUNDO/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 2)
+https://content.uplynk.com/channel/b6a96ed39d694ae1b738faa98cf7dd3f.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 3)
+http://138.121.15.230:9002/TELEMUNDO/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 4)
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5cf96cc422df39f1a338d165/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 5)
+https://d368vp0qqzvkid.cloudfront.net/11603/88889705/hls/master.m3u8?ads.xumo_channelId=88889705a&ads.xumo_ifaType=&ads.xumo_providerId=3819&ads.xumo_providerName=NBCNPHI
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 6)
+https://d4whmvwm0rdvi.cloudfront.net/10007/99991748/hls/master.m3u8?ads.xumo_channelId=99991748&ads.asnw=169843&ads.afid=137391198&ads.sfid=16926452&ads.csid=xumo_[PLATFORM]_TelemundoEpisodic_ssai_cro&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads._fw_did=[IFA]&ads._fw_vcid2=512116:[IFA]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]&ads._fw_content_category=[IAB_content_category]&ads._fw_content_genre=[content_genre]&ads._fw_content_language=es&ads._fw_content_rating=[content_rating]&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads._fw_deviceType=3-Connected_TV&ads.appVersion=[APP_VERSION]&ads.appName=XumoPlay&ads.xumo_contentId=2560&ads.xumo_contentName=TelemundoEpisodic&ads.xumo_providerId=2560&ads.xumo_providerName=TelemundoEpisodic&ads.channelId=99991748&ads._fw_ifa_type=[IFA_TYPE]
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 7)
+https://d1rqgw5gocwo9i.cloudfront.net/10009/99951459/hls/master.m3u8?ads.xumo_channelId=99951459&ads.asnw=169843&ads.afid=442535792&ads.sfid=23780352&ads.caid=telemundodeportesahora_linear&ads.csid=xumo_[PLATFORM]_telemundodeportesahora_ssai_cro&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads._fw_did=[IFA]&ads._fw_vcid2=512116:[IFA]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]&ads._fw_content_category=[IAB_content_category]&ads._fw_content_genre=[content_genre]&ads._fw_content_language=es&ads._fw_content_rating=[content_rating]&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads._fw_deviceType=3-Connected_TV&ads.appVersion=[APP_VERSION]&ads.appName=XumoPlay&ads.xumo_contentId=4281&ads.xumo_contentName=TelemundoDeportesAhora&ads.xumo_providerId=4281&ads.xumo_providerName=TelemundoDeportesAhora&ads.channelId=99951459&ads._fw_ifa_type=[IFA_TYPE]
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 8)
+http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5cf96cc422df39f1a338d165/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2bfeb5-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=11274d9c-4f3d-4891-ae2e-08937bcc8bb5
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 9)
+https://nbcu-telemundoflorida-firetv.amagi.tv/playlist1080.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 10)
+http://181.224.255.210:8001/play/a0ot/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 11)
+http://181.119.215.61:8000/play/a055/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 12)
+http://181.224.200.5:2277/play/a01q/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 13)
+https://xumo-drct-ch836-57aiq.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 14)
+https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/adcee832-5511-4ed1-bcef-58616c0f530f/4.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 15)
+https://xumo-xumoent-ch827-uj0ch.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 16)
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951459/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951459&ads.xumo_streamId=99951459&ads.channelId=99951459&ads.asnw=169843&ads.afid=442535792&ads.sfid=23780352&ads.csid=xumo_web_telemundodeportesahora_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=4281&ads.xumo_contentName=TelemundoDeportesAhora&ads.xumo_providerId=4281&ads.xumo_providerName=TelemundoDeportesAhora&ads.caid=telemundodeportesahora_linear&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=a8160b50-962f-4b62-8de3-01eb035e587a&ads._fw_vcid2=512116:a8160b50-962f-4b62-8de3-01eb035e587a&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 17)
+https://xumo-drct-ch835-ekq0p.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 18)
+http://45.167.1.138:8000/play/a013
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 19)
+http://45.167.1.138:8000/play/a05l
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 21)
+http://45.5.117.57:8900/play/a058/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 22)
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951459/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951459&ads.xumo_streamId=99951459&ads.channelId=99951459&ads.asnw=169843&ads.afid=442535792&ads.sfid=23780352&ads.csid=xumo_web_telemundodeportesahora_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=4281&ads.xumo_contentName=TelemundoDeportesAhora&ads.xumo_providerId=4281&ads.xumo_providerName=TelemundoDeportesAhora&ads.caid=telemundodeportesahora_linear&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=46c8292e-24de-4fd6-b346-a3dd5a5088bf&ads._fw_vcid2=512116:46c8292e-24de-4fd6-b346-a3dd5a5088bf&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 23)
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951459/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951459&ads.xumo_streamId=99951459&ads.channelId=99951459&ads.asnw=169843&ads.afid=442535792&ads.sfid=23780352&ads.csid=xumo_web_telemundodeportesahora_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=4281&ads.xumo_contentName=TelemundoDeportesAhora&ads.xumo_providerId=4281&ads.xumo_providerName=TelemundoDeportesAhora&ads.caid=telemundodeportesahora_linear&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=d004ab41-4789-4278-b09a-b9e76353b64a&ads._fw_vcid2=512116:d004ab41-4789-4278-b09a-b9e76353b64a&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 24)
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951459/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951459&ads.xumo_streamId=99951459&ads.channelId=99951459&ads.asnw=169843&ads.afid=442535792&ads.sfid=23780352&ads.csid=xumo_web_telemundodeportesahora_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=4281&ads.xumo_contentName=TelemundoDeportesAhora&ads.xumo_providerId=4281&ads.xumo_providerName=TelemundoDeportesAhora&ads.caid=telemundodeportesahora_linear&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=72d9f027-ff05-4eac-9c44-d6caf97ea592&ads._fw_vcid2=512116:72d9f027-ff05-4eac-9c44-d6caf97ea592&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 25)
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951459/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951459&ads.xumo_streamId=99951459&ads.channelId=99951459&ads.asnw=169843&ads.afid=442535792&ads.sfid=23780352&ads.csid=xumo_web_telemundodeportesahora_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=4281&ads.xumo_contentName=TelemundoDeportesAhora&ads.xumo_providerId=4281&ads.xumo_providerName=TelemundoDeportesAhora&ads.caid=telemundodeportesahora_linear&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=3e4b52ca-0fd8-4567-826e-0d6d7b8739b2&ads._fw_vcid2=512116:3e4b52ca-0fd8-4567-826e-0d6d7b8739b2&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 26)
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951459/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951459&ads.xumo_streamId=99951459&ads.channelId=99951459&ads.asnw=169843&ads.afid=442535792&ads.sfid=23780352&ads.csid=xumo_web_telemundodeportesahora_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=4281&ads.xumo_contentName=TelemundoDeportesAhora&ads.xumo_providerId=4281&ads.xumo_providerName=TelemundoDeportesAhora&ads.caid=telemundodeportesahora_linear&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=53d82368-81b9-4382-b539-deddd1700ab8&ads._fw_vcid2=512116:53d82368-81b9-4382-b539-deddd1700ab8&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 27)
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951459/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951459&ads.xumo_streamId=99951459&ads.channelId=99951459&ads.asnw=169843&ads.afid=442535792&ads.sfid=23780352&ads.csid=xumo_web_telemundodeportesahora_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=4281&ads.xumo_contentName=TelemundoDeportesAhora&ads.xumo_providerId=4281&ads.xumo_providerName=TelemundoDeportesAhora&ads.caid=telemundodeportesahora_linear&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=3d6ffc6a-0183-4e9e-992a-e40a55cbedc5&ads._fw_vcid2=512116:3d6ffc6a-0183-4e9e-992a-e40a55cbedc5&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 28)
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951459/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951459&ads.xumo_streamId=99951459&ads.channelId=99951459&ads.asnw=169843&ads.afid=442535792&ads.sfid=23780352&ads.csid=xumo_web_telemundodeportesahora_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=4281&ads.xumo_contentName=TelemundoDeportesAhora&ads.xumo_providerId=4281&ads.xumo_providerName=TelemundoDeportesAhora&ads.caid=telemundodeportesahora_linear&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=9d09dfae-2716-45a5-8289-8f94eafda2ec&ads._fw_vcid2=512116:9d09dfae-2716-45a5-8289-8f94eafda2ec&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 29)
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951459/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951459&ads.xumo_streamId=99951459&ads.channelId=99951459&ads.asnw=169843&ads.afid=442535792&ads.sfid=23780352&ads.csid=xumo_web_telemundodeportesahora_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=4281&ads.xumo_contentName=TelemundoDeportesAhora&ads.xumo_providerId=4281&ads.xumo_providerName=TelemundoDeportesAhora&ads.caid=telemundodeportesahora_linear&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=4a31736a-86e2-4217-a312-ed1417e00b56&ads._fw_vcid2=512116:4a31736a-86e2-4217-a312-ed1417e00b56&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 30)
+http://38.190.100.202:8000/play/a04m/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 31)
+http://45.228.234.62:8000/play/a01s/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 32)
+http://45.228.234.62:8000/play/a02a/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 33)
+http://45.228.234.62:8000/play/a034/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 34)
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951459/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951459&ads.xumo_streamId=99951459&ads.channelId=99951459&ads.asnw=169843&ads.afid=442535792&ads.sfid=23780352&ads.csid=xumo_web_telemundodeportesahora_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=4281&ads.xumo_contentName=TelemundoDeportesAhora&ads.xumo_providerId=4281&ads.xumo_providerName=TelemundoDeportesAhora&ads.caid=telemundodeportesahora_linear&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=dfa77fc2-12dc-4937-9825-853b033cc520&ads._fw_vcid2=512116:dfa77fc2-12dc-4937-9825-853b033cc520&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 35)
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951459/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951459&ads.xumo_streamId=99951459&ads.channelId=99951459&ads.asnw=169843&ads.afid=442535792&ads.sfid=23780352&ads.csid=xumo_web_telemundodeportesahora_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=4281&ads.xumo_contentName=TelemundoDeportesAhora&ads.xumo_providerId=4281&ads.xumo_providerName=TelemundoDeportesAhora&ads.caid=telemundodeportesahora_linear&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=1b1b4202-8a1d-4778-831c-6db7d93f6f07&ads._fw_vcid2=512116:1b1b4202-8a1d-4778-831c-6db7d93f6f07&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 36)
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951459/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951459&ads.xumo_streamId=99951459&ads.channelId=99951459&ads.asnw=169843&ads.afid=442535792&ads.sfid=23780352&ads.csid=xumo_web_telemundodeportesahora_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=4281&ads.xumo_contentName=TelemundoDeportesAhora&ads.xumo_providerId=4281&ads.xumo_providerName=TelemundoDeportesAhora&ads.caid=telemundodeportesahora_linear&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=2375990b-acf8-4d88-ba6f-ef6678d5d8e2&ads._fw_vcid2=512116:2375990b-acf8-4d88-ba6f-ef6678d5d8e2&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 37)
+http://190.61.42.218:9000/play/a01l/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 38)
+http://186.33.57.100:8000/play/a1la/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 39)
+https://i.imgur.com/sxNI7nx.png",Telemundo
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 40)
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951459/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951459&ads.xumo_streamId=99951459&ads.channelId=99951459&ads.asnw=169843&ads.afid=442535792&ads.sfid=23780352&ads.csid=xumo_web_telemundodeportesahora_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=4281&ads.xumo_contentName=TelemundoDeportesAhora&ads.xumo_providerId=4281&ads.xumo_providerName=TelemundoDeportesAhora&ads.caid=telemundodeportesahora_linear&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=b8e29dc4-b8ff-44cd-bfb0-5cbd7267094f&ads._fw_vcid2=512116:b8e29dc4-b8ff-44cd-bfb0-5cbd7267094f&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 41)
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951459/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951459&ads.xumo_streamId=99951459&ads.channelId=99951459&ads.asnw=169843&ads.afid=442535792&ads.sfid=23780352&ads.csid=xumo_web_telemundodeportesahora_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=4281&ads.xumo_contentName=TelemundoDeportesAhora&ads.xumo_providerId=4281&ads.xumo_providerName=TelemundoDeportesAhora&ads.caid=telemundodeportesahora_linear&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=064e8259-2c8c-4ee4-b85b-1f60d989fe72&ads._fw_vcid2=512116:064e8259-2c8c-4ee4-b85b-1f60d989fe72&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 42)
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951459/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951459&ads.xumo_streamId=99951459&ads.channelId=99951459&ads.asnw=169843&ads.afid=442535792&ads.sfid=23780352&ads.csid=xumo_web_telemundodeportesahora_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=4281&ads.xumo_contentName=TelemundoDeportesAhora&ads.xumo_providerId=4281&ads.xumo_providerName=TelemundoDeportesAhora&ads.caid=telemundodeportesahora_linear&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=94125a1b-7657-41a4-b31a-87a8824c57c8&ads._fw_vcid2=512116:94125a1b-7657-41a4-b31a-87a8824c57c8&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 43)
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951459/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951459&ads.xumo_streamId=99951459&ads.channelId=99951459&ads.asnw=169843&ads.afid=442535792&ads.sfid=23780352&ads.csid=xumo_web_telemundodeportesahora_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=4281&ads.xumo_contentName=TelemundoDeportesAhora&ads.xumo_providerId=4281&ads.xumo_providerName=TelemundoDeportesAhora&ads.caid=telemundodeportesahora_linear&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=7d05605d-5a26-4bd9-9146-32d66f5386ff&ads._fw_vcid2=512116:7d05605d-5a26-4bd9-9146-32d66f5386ff&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 44)
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951459/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951459&ads.xumo_streamId=99951459&ads.channelId=99951459&ads.asnw=169843&ads.afid=442535792&ads.sfid=23780352&ads.csid=xumo_web_telemundodeportesahora_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=4281&ads.xumo_contentName=TelemundoDeportesAhora&ads.xumo_providerId=4281&ads.xumo_providerName=TelemundoDeportesAhora&ads.caid=telemundodeportesahora_linear&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=947e9254-2c54-4b56-bb6e-06273d233c49&ads._fw_vcid2=512116:947e9254-2c54-4b56-bb6e-06273d233c49&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 45)
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951459/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951459&ads.xumo_streamId=99951459&ads.channelId=99951459&ads.asnw=169843&ads.afid=442535792&ads.sfid=23780352&ads.csid=xumo_web_telemundodeportesahora_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=4281&ads.xumo_contentName=TelemundoDeportesAhora&ads.xumo_providerId=4281&ads.xumo_providerName=TelemundoDeportesAhora&ads.caid=telemundodeportesahora_linear&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=a78f6ca1-56ae-426f-a5b5-1b4941537823&ads._fw_vcid2=512116:a78f6ca1-56ae-426f-a5b5-1b4941537823&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 46)
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951459/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951459&ads.xumo_streamId=99951459&ads.channelId=99951459&ads.asnw=169843&ads.afid=442535792&ads.sfid=23780352&ads.csid=xumo_web_telemundodeportesahora_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=4281&ads.xumo_contentName=TelemundoDeportesAhora&ads.xumo_providerId=4281&ads.xumo_providerName=TelemundoDeportesAhora&ads.caid=telemundodeportesahora_linear&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=64a430f3-ac15-4e15-be0f-9d28a9a6e864&ads._fw_vcid2=512116:64a430f3-ac15-4e15-be0f-9d28a9a6e864&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 47)
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951459/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951459&ads.xumo_streamId=99951459&ads.channelId=99951459&ads.asnw=169843&ads.afid=442535792&ads.sfid=23780352&ads.csid=xumo_web_telemundodeportesahora_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=4281&ads.xumo_contentName=TelemundoDeportesAhora&ads.xumo_providerId=4281&ads.xumo_providerName=TelemundoDeportesAhora&ads.caid=telemundodeportesahora_linear&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=1885a3cb-b20e-475d-8c22-54ffd973942d&ads._fw_vcid2=512116:1885a3cb-b20e-475d-8c22-54ffd973942d&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 48)
+http://181.209.194.253:8200/play/a05b/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 49)
+http://181.209.194.253:8200/play/a00w/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 50)
+http://181.209.194.253:8200/play/a01o/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 51)
+http://45.70.201.81:8000/play/a350/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 52)
+http://186.189.215.34:5555/play/a05b/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 53)
+http://186.189.215.34:5555/play/a00w/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 54)
+http://186.189.215.34:5555/play/a01o/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 55)
+http://45.224.96.220:18000/play/a06s/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 56)
+http://190.61.37.125:8000/play/a06o/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 57)
+http://190.61.37.125:8000/play/a021/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 58)
+http://190.61.37.125:8000/play/a07b/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 59)
+http://45.4.92.118:9090/play/a02n/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 60)
+http://158.172.217.18:8000/play/a015/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 61)
+https://jmp2.uk/plu-5cf96cc422df39f1a338d165.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/telemundo-us.png",Telemundo (ES 62)
+https://jmp2.uk/plu-65790feacbd0d60008fac87a.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/univision-us.png",Univision (ES 1)
+http://168.228.44.241:9997/play/a09d/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/univision-us.png",Univision (ES 2)
+http://45.167.1.138:8000/play/a06k
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/univision-us.png",Univision (ES 3)
+http://138.121.15.230:9002/UNIVISION/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/univision-us.png",Univision (ES 4)
+http://181.119.215.61:8000/play/a0kr/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/univision-us.png",Univision (ES 5)
+http://45.228.234.62:8000/play/a07a/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/univision-us.png",Univision (ES 6)
+http://181.209.194.253:8200/play/a04q/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/univision-us.png",Univision (ES 7)
+http://181.209.194.253:8200/play/a0i0/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/univision-us.png",Univision (ES 8)
+http://45.70.201.81:8000/play/a351/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/univision-us.png",Univision (ES 9)
+http://186.189.215.34:5555/play/a04q/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/univision-us.png",Univision (ES 10)
+http://186.189.215.34:5555/play/a0i0/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/yowmamasita/usa-tv-next/main/public/logos/usa/univision-us.png",Univision (ES 11)
+http://190.61.37.125:8000/play/a05r/index.m3u8
